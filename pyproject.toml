@@ -7,7 +7,7 @@ authors = [
     { name = "Lee-HJ0227", email = "whoiskevin21@g.yju.ac.kr" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = ["fastapi (>=0.168.0,<0.169.0)"]
 
 [project.scripts]
 hyukjoon-backend-study = "hyukjoon_backend_study:main"
