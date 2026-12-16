@@ -101,6 +101,17 @@ files = [
 typing-extensions = ">=4.5.0"
 
 [[package]]
+name = "py-ulid"
+version = "1.0.3"
+description = "Python library that provides an implementation of the ULID Specification"
+optional = false
+python-versions = "*"
+groups = ["main"]
+files = [
+    {file = "py-ulid-1.0.3.tar.gz", hash = "sha256:e30fcd14386fb6568efe6345b4656cb79bf5b9f54b83822d2e36ca728fe0a661"},
+]
+
+[[package]]
 name = "pydantic"
 version = "2.14.4"
 description = "Data validation using Python type hints"
@@ -323,4 +334,4 @@ typing-extensions = ">=4.15.0"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13"
-content-hash = "7a8a03a0d388e603c1133a8e64275a2785adff96dd8ea92d1749d54596a7b32c"
+content-hash = "bc17989dec1a36cc66b6894cfe32797df0be28b5cde5931a97efaef6900babe9"
